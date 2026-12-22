@@ -3,3 +3,5 @@ requests
 psutil
 netifaces
 py-cpuinfo
+cryptography==46.0.3
+pydantic==2.10.5
